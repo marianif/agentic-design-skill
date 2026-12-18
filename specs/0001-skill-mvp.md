@@ -1,9 +1,9 @@
 # 0001 — Skill MVP: contract-first agentic design
 
-Status: doing
+Status: verified
 Milestone: M0
 Covers: `PRODUCT.md` (What it is, Principles, Success signals); `docs/01-approach.md`; `docs/02-workflow.md`; `docs/03-vocabulary.md`; `docs/04-packaging.md`
-Next step: Run smoke briefs S1–S3 with a fresh agent, then close and fold back.
+Next step: Complete — smoke briefs S1–S3 passed; slice closed and spec frozen.
 
 ## Goal
 
@@ -45,7 +45,7 @@ None. Truth docs land in this bootstrap slice.
 - [x] T2 write `skills/agentic-design-skill/SKILL.md` and the two references
 - [x] T3 write `skills/agentic-design-skill/examples/worked-example.md`
 - [x] T4 wire `scripts/spec-audit.mjs` and CI workflow, run the audit
-- [ ] T5 run smoke briefs S1–S3 with a fresh agent and record results
+- [x] T5 run smoke briefs S1–S3 with a fresh agent and record results
 
 ## Verification
 
@@ -63,3 +63,4 @@ None. Truth docs land in this bootstrap slice.
 - (while doing) Payload layout: with `SKILL.md` at the repo root, the skills CLI copied the whole repo (docs, specs, scripts) into the skill folder. Runtime payload moved to `skills/agentic-design/` (`SKILL.md`, `references/`, `examples/`, `LICENSE`); `npx skills add` now discovers `skills/agentic-design/SKILL.md` and installs only that folder. Repo docs and links point at the new payload paths.
 - (while doing) Indexing/name: the skill, folder and repo are now named `agentic-design-skill` (`marianif/agentic-design-skill`), with frontmatter name matching the folder; install commands, docs, links and listing URLs updated. The GitHub repo was renamed, so old URLs redirect.
 - (while doing) Clean payload verified after the rename: `npx skills add marianif/agentic-design-skill --list` reports one skill (`agentic-design-skill`), and a test install copies only `LICENSE`, `SKILL.md`, `examples/worked-example.md`, `references/interaction-contract.md` and `references/patterns.md` into `agentic-design-skill/`. skills.sh serves https://www.skills.sh/marianif/agentic-design-skill (at check time the page also listed the old `agentic-design` entry from the v0.1.0 indexing).
+- (while doing) T5 smoke briefs S1–S3 passed on fresh child agents. S1 (support reply assistant): framing → contract → surface map → state/failure sheet → critic before screens; inline-only, six states per surface, four failures, all six gates. S2 (background folder organiser): plan approval, folder permissions, per-item undo and reversibility, on-device scope with data controls, four failures incl. live-edit collision, all six gates. S3 (copy rewriter): inline-only, no chat thread or canvas added, three failures, all six gates. No truth-doc change needed; spec closes.

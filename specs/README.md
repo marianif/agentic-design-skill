@@ -19,7 +19,7 @@
 
 | Spec | Status | Milestone | Covers |
 |---|---|---|---|
-| [0001-skill-mvp.md](0001-skill-mvp.md) | doing | M0 | `PRODUCT.md`; `docs/01-approach.md`; `docs/02-workflow.md`; `docs/03-vocabulary.md`; `docs/04-packaging.md` |
+| [0001-skill-mvp.md](0001-skill-mvp.md) | verified | M0 | `PRODUCT.md`; `docs/01-approach.md`; `docs/02-workflow.md`; `docs/03-vocabulary.md`; `docs/04-packaging.md` |
 | 0002-states-and-failures | pending | M1 | `docs/02-workflow.md` step 4 depth |
 | 0003-trust-and-reversibility | pending | M1 | `docs/02-workflow.md` step 2 and step 4 depth |
 | 0004-constrained-generation | pending | M2 | `docs/03-vocabulary.md` additions |
@@ -32,15 +32,15 @@ Pending rows become files when their milestone starts. The index is the thread: 
 
 | Truth | Covered by |
 |---|---|
-| `PRODUCT.md` all | 0001 (doing) |
-| `docs/01-approach.md` all | 0001 (doing) |
-| `docs/02-workflow.md` steps 1–3 and 5, output order | 0001 (doing) |
+| `PRODUCT.md` all | 0001 |
+| `docs/01-approach.md` all | 0001 |
+| `docs/02-workflow.md` steps 1–3 and 5, output order | 0001 |
 | `docs/02-workflow.md` step 4 depth | 0002 (pending) |
 | `docs/02-workflow.md` step 2 and step 4 depth | 0003 (pending) |
 | `docs/02-workflow.md` boundaries | 0002 (pending), 0003 (pending), 0004 (pending), 0005 (pending), 0006 (pending) |
-| `docs/03-vocabulary.md` six families and sources | 0001 (doing) |
+| `docs/03-vocabulary.md` six families and sources | 0001 |
 | `docs/03-vocabulary.md` selection rule, future additions | 0004 (pending) |
-| `docs/04-packaging.md` all | 0001 (doing) |
+| `docs/04-packaging.md` all | 0001 |
 
 A section of truth with no spec in this table is either not yet planned or a gap: add it to the right spec before closing that spec.
 
