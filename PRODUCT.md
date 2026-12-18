@@ -1,0 +1,43 @@
+# PRODUCT.md
+
+## What it is
+
+Agentic Design is a portable design skill for agents. It changes how an agent approaches products where an AI agent acts on the user's behalf: before drawing screens it writes a short interaction contract, chooses a surface per job, names the states and failures the user will live through, and only then wireframes. The skill ships as `SKILL.md` plus two references and one worked example, and works in any harness that loads `SKILL.md` skills, with Open Design as the primary target.
+
+## Why
+
+Design skills and agents default to a static-UI habit: pages, components, a chat box attached. Agentic products fail differently. The interface has to make delegation legible, show what the agent is doing, let people correct or stop it, and degrade cleanly when a tool fails or a permission is missing. Most design agents jump straight to screens and never write those decisions down. This skill exists to force a different order of work, not to teach a large taxonomy.
+
+## For whom
+
+- Design agents in a harness, primarily Open Design, asked to design an agentic product or feature from a brief.
+- Any general coding agent that loads `SKILL.md` skills and is about to design or prototype an AI or agent surface.
+- People installing the skill into their agent who want to grasp the approach quickly.
+
+## Scope
+
+- **In now:** MVP 0001 — the contract-first loop, surface choice per step with a compact Shape of AI vocabulary, plain-language states and failures, a six-question critic pass, one worked example, Agent Skill packaging.
+- **Not now:** deeper state lifecycle and delivery/accessibility mechanics (0002), trust and reversibility reference (0003), constrained generative composition (0004), scored review rubric and evals (0005), an example library (0006). Kept as pending rows in [`specs/README.md`](specs/README.md).
+
+## Principles
+
+- **Contract before screens.** No wireframe, component list or code until the Interaction Contract exists.
+- **Surface per step, not per app.** Chat is a legitimate default; a canvas, inline control or ambient notice must earn its place with a user's job.
+- **Name reality.** Every step names what the user sees while the agent works, waits, is blocked or fails, and what they can do about it.
+- **Explain the approach, don't compile an encyclopedia.** If a rule needs a paragraph of engineering, it is out of the MVP. One decision point beats ten terms.
+- **Borrow vocabulary, never text.** Third-party patterns are paraphrased and cited, with their licence respected.
+
+## Success signals
+
+- A fresh agent given a brief and the skill produces an Interaction Contract before any UI artifact, in three smoke briefs out of three.
+- Each chosen surface is justified by the user's job; at least one brief legitimately keeps chat as its only surface.
+- State and failure coverage names the six plain states and at least three concrete failures (tool timeout, missing permission, off-schema or partial result).
+- `node scripts/spec-audit.mjs --strict` passes.
+- A newcomer reading [`README.md`](README.md) can state the difference in under two minutes.
+
+## Constraints and risks
+
+- **Source licences:** Shape of AI is CC-BY-NC-SA (paraphrase with attribution, no copied descriptions); Microsoft HAX, Google PAIR and Apple HIG are cited only.
+- **Over-prescription:** too many gates turn the skill into a form. Keep the loop to five steps and six gates in the MVP.
+- **Technical creep:** accessibility mechanics, latency thresholds and evaluation scoring are deliberately deferred.
+- **Overlap:** `design-brief-for-agent` already covers brief → prototype → review; this skill is a companion layer for agentic surfaces, not a fork of that workflow.

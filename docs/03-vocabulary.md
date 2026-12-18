@@ -1,0 +1,30 @@
+# 03 — Vocabulary and sources
+
+Vocabulary gives the agent one or two words for a surface or control. It is a naming aid, not a checklist: from step 3, only controls that serve a decision in the contract survive.
+
+## Primary source — The Shape of AI
+
+- **Source:** *The Shape of AI*, Emily Campbell — <https://www.shapeof.ai/> (accessed 2026-12-18).
+- **Licence:** CC-BY-NC-SA. The repo does not copy their descriptions; it paraphrases short definitions in its own words and links to the library. The repo's MIT licence does not cover their material.
+- **Use:** the six families of UX patterns and a selected set of pattern names. The lookup the agent reads is [`references/patterns.md`](../references/patterns.md).
+
+| Family | What it helps with |
+|---|---|
+| Wayfinders | Starting, shaping and recovering a request when the canvas is blank or the intent is thin. |
+| Inputs | Directed actions on content: generate, transform, restructure, extend. |
+| Tuners | Scoping the response with references, context, constraints and modes. |
+| Governors | Keeping the user in charge of what the agent is doing: plans, controls, checking, memory. |
+| Trust builders | Making limits, provenance, consent and data use legible. |
+| Identifiers | How the AI actor itself is presented — name, persona, visual cues. |
+
+## Secondary anchors used in the MVP
+
+Only small, decision-making insertions were taken, all paraphrased:
+
+- **Apple HIG — Machine Learning** (<https://developer.apple.com/design/human-interface-guidelines/machine-learning>, accessed 2026-12-18): the role axes are reduced to three framing questions in step 1 — error cost (critical/complementary), proactivity and interruption (proactive/reactive), data sensitivity (private/public).
+- **Microsoft HAX Toolkit — Guidelines for Human-AI Interaction** (<https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/>, accessed 2026-12-18; guidelines from Amershi et al., CHI 2019): the guidelines behind the six critic gates (G1–G2, G7–G9, G11, G17–G18) are restated as plain yes/no questions in [`02-workflow.md`](02-workflow.md).
+- **Google PAIR — People + AI Guidebook** (<https://pair.withgoogle.com/guidebook>, accessed 2026-12-18) and **Apple HIG — Generative AI**: background for the approach only; no content is used directly in the MVP.
+
+## Selection rule
+
+A pattern name enters [`references/patterns.md`](../references/patterns.md) only if it helps name a surface or control the loop would otherwise describe in a sentence. When adding one, keep the source and access date here, paraphrase, and check whether a truth doc changes. The MVP list maps one-to-one to the six families.

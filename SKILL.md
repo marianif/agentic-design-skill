@@ -1,0 +1,87 @@
+---
+name: agentic-design
+description: Design agentic product experiences with a contract-first loop. Use when asked to design or prototype a product, feature or flow where an AI agent acts for the user — an AI assistant, copilot, task agent, tool-using or generative feature, or any interface with delegation and human-in-the-loop approval — before choosing screens or components.
+---
+
+# Agentic Design
+
+Agentic products put an actor between the user's intent and the outcome. Treat the interface as a negotiation surface, not a set of pages. Screens are the last artifact, not the first.
+
+Use this skill for design and prototyping. It applies whenever AI does work for the user; skip it for static UI with no delegated or generative step.
+
+## The loop
+
+Run the five steps in order. Produce steps 1–4 as visible artifacts even if the user asked only for screens. If the scope is too big for one contract, say so and narrow it.
+
+### 1. Frame the job (3 lines)
+
+Answer in three short lines:
+
+- Cost of a wrong result: critical or complementary, and why.
+- Proactivity: can the agent act unasked, and how much interruption can the user take?
+- Data sensitivity: does the step touch private data, money or permissions?
+
+### 2. Write the Interaction Contract
+
+Read `references/interaction-contract.md` and fill it in. It is one page; mark unknowns as `Assumption:`. Do not draw, list components or write code before it exists.
+
+### 3. Choose a surface per step
+
+Read `references/patterns.md`. For each delegated step pick one primary surface — thread, canvas, inline control or ambient — and name the controls you need using the six pattern families. Put it in a table:
+
+| Delegated step | Surface | Vocabulary | Why this surface |
+|---|---|---|---|
+| ... | ... | ... | ... |
+
+Rules:
+
+- Chat/thread is the default and a valid answer. A canvas, inline control or ambient notice must earn its place by the user's job.
+- Decide per step, not per app: a journey may switch surfaces.
+- Keep only controls that change a decision in the contract. Drop decoration.
+- Never invent a capability: if a pattern needs data or a permission the product does not have, say so.
+
+### 4. State the states and failures
+
+For each step's surface, write what the user sees and can do in six plain states: **thinking**, **working** (a tool running), **waiting for you**, **blocked**, **done**, **failed**. Place user options where they matter: stop, redirect, correct, retry, undo, ask why.
+
+Cover at least three concrete failures and their deterministic fallback:
+
+- a tool timeout or outage;
+- a missing permission or connection;
+- an off-schema or partial result.
+
+A fallback never shows a blank screen, preserves the user's input, and leaves a manual or partial path usable. Stay at behavior level: do not design transport, latency or announcement mechanics.
+
+### 5. Run the critic pass
+
+Answer six yes/no gates. Any "No" sends you back to the contract, surface map or state sheet: fix the design, not the wording, then recheck.
+
+1. **Capability** — Can a first-time user tell what the agent can do, and how well?
+2. **Control** — Can they invoke, dismiss and redirect it easily in context?
+3. **Correction** — Can a wrong result be corrected easily, with a visible effect?
+4. **Explanation** — Can they tell what the agent did and why, at the level the job needs?
+5. **Global control** — Are memory, data and permissions managed from a visible place?
+6. **Change** — If behavior changes over time, is the user told?
+
+Show the six gates with pass or fail. Only when all six pass may you produce wireframes, flows, component specs or code — and only if requested.
+
+## Output order
+
+1. Framing (3 lines)
+2. Interaction Contract
+3. Surface map (table)
+4. State and failure sheet
+5. Optional: wireframes, flows or code
+
+Stop after step 4 if the user asked only for the plan; proceed to 5 when the brief asks for screens, a prototype or code. Write output copy in the user's language.
+
+A complete run on a sample brief is in `examples/worked-example.md`.
+
+## Red flags in your own output
+
+- Jumping to a screen, component list or code before the contract exists.
+- Picking a surface per app ("the app has a chat") instead of per step.
+- A surface map row without a user job behind it.
+- A happy path with no blocked or failed state, or an apology text where a fallback should be.
+- Nine controls where two would decide the matter.
+- Padding the document with vocabulary terms instead of using them.
