@@ -14,7 +14,7 @@ Three shifts define the approach. They are the thing a user of the skill should 
 
 ## What the user receives
 
-The skill's outputs are artifacts in order: a three-line framing, the Interaction Contract, the surface map and the state and failure sheet. The contract records the job, the delegation boundary, the reversibility of each action, how the user will correct or recover, and the success signal; its fill-in template lives in [`references/interaction-contract.md`](../references/interaction-contract.md). Only after the six-question critic pass in [`02-workflow.md`](02-workflow.md) may wireframes or code follow.
+The skill's outputs are artifacts in order: a three-line framing, the Interaction Contract, the surface map and the state and failure sheet. The contract records the job, the delegation boundary, the reversibility of each action, how the user will correct or recover, and the success signal; its fill-in template lives in [`references/interaction-contract.md`](../skills/agentic-design-skill/references/interaction-contract.md). Only after the six-question critic pass in [`02-workflow.md`](02-workflow.md) may wireframes or code follow.
 
 ## When to use it
 

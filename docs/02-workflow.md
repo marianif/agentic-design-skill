@@ -18,11 +18,11 @@ Ask three questions, adapted from Apple's ML role axes, and keep the answers to 
 
 ### Step 2 — Interaction Contract
 
-Fill [`references/interaction-contract.md`](../references/interaction-contract.md) before any screen, component list or code. The contract stays within one page; when the scope does not fit, split the design or cut scope rather than growing the form. Unknowns are written as explicit `Assumption:` lines, not skipped.
+Fill [`references/interaction-contract.md`](../skills/agentic-design-skill/references/interaction-contract.md) before any screen, component list or code. The contract stays within one page; when the scope does not fit, split the design or cut scope rather than growing the form. Unknowns are written as explicit `Assumption:` lines, not skipped.
 
 ### Step 3 — Surface map
 
-For each delegated step choose one primary surface — **thread**, **canvas**, **inline control** or **ambient** — and name its controls with the vocabulary in [`03-vocabulary.md`](03-vocabulary.md) (lookup: [`references/patterns.md`](../references/patterns.md)). Each row states the user's job and why that surface serves it. Rules:
+For each delegated step choose one primary surface — **thread**, **canvas**, **inline control** or **ambient** — and name its controls with the vocabulary in [`03-vocabulary.md`](03-vocabulary.md) (lookup: [`references/patterns.md`](../skills/agentic-design-skill/references/patterns.md)). Each row states the user's job and why that surface serves it. Rules:
 
 - Chat/thread is a legitimate default; a canvas, inline control or ambient surface must earn its place.
 - Pick per step, not per app: one journey can use several surfaces.
@@ -49,7 +49,7 @@ Only when all six pass may wireframes, flows or code follow — and only if the 
 
 ## Output order
 
-The agent delivers: framing (3 lines) → Interaction Contract → surface map table → state and failure sheet → then, optionally, wireframes/flow/code. A full run is shown in [`examples/worked-example.md`](../examples/worked-example.md).
+The agent delivers: framing (3 lines) → Interaction Contract → surface map table → state and failure sheet → then, optionally, wireframes/flow/code. A full run is shown in [`examples/worked-example.md`](../skills/agentic-design-skill/examples/worked-example.md).
 
 ## Boundaries
 

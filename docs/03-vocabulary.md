@@ -6,7 +6,7 @@ Vocabulary gives the agent one or two words for a surface or control. It is a na
 
 - **Source:** *The Shape of AI*, Emily Campbell — <https://www.shapeof.ai/> (accessed 2026-12-18).
 - **Licence:** CC-BY-NC-SA. The repo does not copy their descriptions; it paraphrases short definitions in its own words and links to the library. The repo's MIT licence does not cover their material.
-- **Use:** the six families of UX patterns and a selected set of pattern names. The lookup the agent reads is [`references/patterns.md`](../references/patterns.md).
+- **Use:** the six families of UX patterns and a selected set of pattern names. The lookup the agent reads is [`references/patterns.md`](../skills/agentic-design-skill/references/patterns.md).
 
 | Family | What it helps with |
 |---|---|
@@ -27,4 +27,4 @@ Only small, decision-making insertions were taken, all paraphrased:
 
 ## Selection rule
 
-A pattern name enters [`references/patterns.md`](../references/patterns.md) only if it helps name a surface or control the loop would otherwise describe in a sentence. When adding one, keep the source and access date here, paraphrase, and check whether a truth doc changes. The MVP list maps one-to-one to the six families.
+A pattern name enters [`references/patterns.md`](../skills/agentic-design-skill/references/patterns.md) only if it helps name a surface or control the loop would otherwise describe in a sentence. When adding one, keep the source and access date here, paraphrase, and check whether a truth doc changes. The MVP list maps one-to-one to the six families.

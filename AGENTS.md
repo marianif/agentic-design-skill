@@ -2,9 +2,9 @@
 
 ## This repo
 
-A portable Agent Skill. The runtime payload an installing harness loads is `SKILL.md`, `references/` and `examples/`. `README.md`, `LICENSE`, `PRODUCT.md`, `docs/`, `specs/`, `scripts/` and CI are for people and maintenance. Format, triggers and install rules are owned by `docs/04-packaging.md`. Everything in this repository is in English.
+A portable Agent Skill. The runtime payload an installing harness loads lives in `skills/agentic-design-skill/`: `SKILL.md`, `references/`, `examples/` and a copy of `LICENSE`. `README.md`, `PRODUCT.md`, `docs/`, `specs/`, `scripts/` and CI are for people and maintenance, and the skills CLI does not install them. Format, triggers and install rules are owned by `docs/04-packaging.md`. Everything in this repository is in English.
 
-When a change alters the skill's behavior, update the owning truth doc in `docs/` and the runtime file (`SKILL.md`, a reference or the example) in the same commit, then follow the fold-back rules in `specs/README.md`. Never copy a fact from `docs/` into `SKILL.md` prose; link or apply it.
+When a change alters the skill's behavior, update the owning truth doc in `docs/` and the runtime file (`skills/agentic-design-skill/SKILL.md`, a reference or the example) in the same commit, then follow the fold-back rules in `specs/README.md`. Never copy a fact from `docs/` into `SKILL.md` prose; link or apply it.
 
 ## Reading the docs
 
@@ -17,7 +17,7 @@ One fact, one file:
 | the five-step loop, output order, critic gates, boundaries | [`docs/02-workflow.md`](docs/02-workflow.md) |
 | pattern families, sources, attribution and licences | [`docs/03-vocabulary.md`](docs/03-vocabulary.md) |
 | skill format, triggers, progressive disclosure, install | [`docs/04-packaging.md`](docs/04-packaging.md) |
-| runtime skill payload | [`SKILL.md`](SKILL.md), [`references/`](references/), [`examples/`](examples/) |
+| runtime skill payload | [`skills/agentic-design-skill/SKILL.md`](skills/agentic-design-skill/SKILL.md), [`skills/agentic-design-skill/references/`](skills/agentic-design-skill/references/), [`skills/agentic-design-skill/examples/`](skills/agentic-design-skill/examples/) |
 | specs: workflow, index, coverage, active slice | [`specs/README.md`](specs/README.md) |
 
 Keep only the rows for files that exist. If a fact changes, update its owning

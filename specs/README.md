@@ -24,7 +24,7 @@
 | 0003-trust-and-reversibility | pending | M1 | `docs/02-workflow.md` step 2 and step 4 depth |
 | 0004-constrained-generation | pending | M2 | `docs/03-vocabulary.md` additions |
 | 0005-review-rubric-and-evals | pending | M2 | `docs/02-workflow.md` step 5 depth |
-| 0006-example-library | pending | M2 | `docs/02-workflow.md` boundaries; `examples/` |
+| 0006-example-library | pending | M2 | `docs/02-workflow.md` boundaries; `skills/agentic-design-skill/examples/` |
 
 Pending rows become files when their milestone starts. The index is the thread: status here and `Next step` in the active spec say what happens next.
 

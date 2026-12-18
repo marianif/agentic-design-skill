@@ -2,7 +2,7 @@
 
 ## What it is
 
-Agentic Design is a portable design skill for agents. It changes how an agent approaches products where an AI agent acts on the user's behalf: before drawing screens it writes a short interaction contract, chooses a surface per job, names the states and failures the user will live through, and only then wireframes. The skill ships as `SKILL.md` plus two references and one worked example, and works in any harness that loads `SKILL.md` skills, with Open Design as the primary target.
+Agentic Design Skill is a portable design skill for agents. It changes how an agent approaches products where an AI agent acts on the user's behalf: before drawing screens it writes a short interaction contract, chooses a surface per job, names the states and failures the user will live through, and only then wireframes. The skill ships as `SKILL.md` plus two references and one worked example, and works in any harness that loads `SKILL.md` skills, with Open Design as the primary target.
 
 ## Why
 

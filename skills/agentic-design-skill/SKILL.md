@@ -1,9 +1,9 @@
 ---
-name: agentic-design
+name: agentic-design-skill
 description: Design agentic product experiences with a contract-first loop. Use when asked to design or prototype a product, feature or flow where an AI agent acts for the user — an AI assistant, copilot, task agent, tool-using or generative feature, or any interface with delegation and human-in-the-loop approval — before choosing screens or components.
 ---
 
-# Agentic Design
+# Agentic Design Skill
 
 Agentic products put an actor between the user's intent and the outcome. Treat the interface as a negotiation surface, not a set of pages. Screens are the last artifact, not the first.
 
