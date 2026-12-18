@@ -9,7 +9,7 @@ Classic UI design assumes deterministic software: a job maps to a screen, the pa
 Three shifts define the approach. They are the thing a user of the skill should notice first.
 
 1. **Screens come last.** The order is Interaction Contract → surface map → state and failure sheet → wireframe or code (only if asked). No UI artifact is shown before the decisions exist.
-2. **Surface per step, not per app.** A single delegated journey can use a thread to ask, a canvas to compare, an inline control to approve and an ambient notice to follow up later. Chat stays the default; any richer surface has to earn its place by a user's job.
+2. **Surface per step, not per app.** A single delegated journey can use a thread to ask, a canvas to compare, an inline control to approve and an ambient notice to follow up later. Chat stays the default; any richer surface has to earn its place by a user's job. Each surface has a playbook that says when it wins, when it loses to another and what its state sheet covers.
 3. **States are the design.** What the user sees while the agent thinks, runs a tool, waits for them, is blocked, fails or finishes — and what they can do there — is the substance, not a checklist added afterwards.
 
 ## What the user receives
@@ -33,7 +33,8 @@ The skill's outputs are artifacts in order: a three-line framing, the Interactio
 
 - **Delegated step** — one unit where the agent does something for the user; the unit of design.
 - **Interaction Contract** — the one-page record of what is delegated, how it can fail and what success looks like.
-- **Surface** — thread, canvas, inline control or ambient notice; chosen per step.
+- **Surface** — thread, canvas, inline control or ambient notice; chosen per step and described in its own verbs.
+- **Surface playbook** — the per-surface rules in [`references/surfaces.md`](../skills/agentic-design-skill/references/surfaces.md): when it wins and loses, and what its state sheet covers.
 - **State and failure sheet** — the plain six states and the fallbacks the user experiences.
 - **Critic pass** — six yes/no gates that must pass before any screen.
 

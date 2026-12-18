@@ -15,7 +15,7 @@ Paths are relative to `skills/agentic-design-skill/`:
 
 - `SKILL.md` is always loaded and holds the loop, the critic gates and the output order. Target under 200 lines.
 - `references/interaction-contract.md` is read at step 2.
-- `references/patterns.md` is read at step 3.
+- `references/patterns.md` and `references/surfaces.md` are read at step 3.
 - `examples/worked-example.md` is an optional illustration after or alongside the loop.
 - Repo-only material (`README.md`, `PRODUCT.md`, `docs/`, `specs/`, `scripts/`, CI) sits outside the skill folder and is not needed at runtime or installed by the skills CLI.
 

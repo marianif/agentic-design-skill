@@ -22,15 +22,16 @@ Fill [`references/interaction-contract.md`](../skills/agentic-design-skill/refer
 
 ### Step 3 — Surface map
 
-For each delegated step choose one primary surface — **thread**, **canvas**, **inline control** or **ambient** — and name its controls with the vocabulary in [`03-vocabulary.md`](03-vocabulary.md) (lookup: [`references/patterns.md`](../skills/agentic-design-skill/references/patterns.md)). Each row states the user's job and why that surface serves it. Rules:
+For each delegated step choose one primary surface — **thread**, **canvas**, **inline control** or **ambient** — and name its controls with the vocabulary in [`03-vocabulary.md`](03-vocabulary.md) (lookups: [`references/patterns.md`](../skills/agentic-design-skill/references/patterns.md) and [`references/surfaces.md`](../skills/agentic-design-skill/references/surfaces.md)). The surface playbooks state what each surface is for, when it loses to another and what its part of the state sheet covers. Each row states the user's job and why that surface serves it. Rules:
 
-- Chat/thread is a legitimate default; a canvas, inline control or ambient surface must earn its place.
-- Pick per step, not per app: one journey can use several surfaces.
+- Chat/thread is a legitimate default; a canvas, inline control or ambient surface must earn its place by the user's job, and its playbook names when it would lose to another surface.
+- Pick per step, not per app: one journey can use several surfaces. When the journey hands off, name the handoff.
+- Describe a surface in its own verbs; do not simulate thread habits inside a notification, an inline action or a canvas.
 - Pick only controls that change a decision in the contract; drop the rest.
 
 ### Step 4 — State and failure sheet
 
-For each step's surface, state what the user sees and can do in six plain states: **thinking**, **working** (a tool running), **waiting for you**, **blocked**, **done**, **failed**. User options to allocate where they belong: stop, redirect, correct, retry, undo, ask why. Always cover at least three concrete failures — a tool timeout, a missing permission or connection, and an off-schema or partial result — each with a deterministic fallback: the screen never goes blank, the user's input survives, and a manual or partial path stays usable. This MVP stays in plain behavior language; delivery mechanics (transport, latency budgets, announcement behavior) are out of scope.
+For each step's surface, in that surface's own terms, state what the user sees and can do in six plain states: **thinking**, **working** (a tool running), **waiting for you**, **blocked**, **done**, **failed**. User options to allocate where they belong: stop, redirect, correct, retry, undo, ask why. Always cover at least three concrete failures — a tool timeout, a missing permission or connection, and an off-schema or partial result — each with a deterministic fallback: the screen never goes blank, the user's input survives, and a manual or partial path stays usable. This MVP stays in plain behavior language; delivery mechanics (transport, latency budgets, announcement behavior) are out of scope.
 
 ### Step 5 — Critic pass
 

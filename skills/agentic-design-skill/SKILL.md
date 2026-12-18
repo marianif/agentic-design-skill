@@ -27,7 +27,7 @@ Read `references/interaction-contract.md` and fill it in. It is one page; mark u
 
 ### 3. Choose a surface per step
 
-Read `references/patterns.md`. For each delegated step pick one primary surface — thread, canvas, inline control or ambient — and name the controls you need using the six pattern families. Put it in a table:
+Read `references/patterns.md` and `references/surfaces.md`. For each delegated step pick one primary surface — thread, canvas, inline control or ambient — and name the controls you need using the six pattern families. Put it in a table:
 
 | Delegated step | Surface | Vocabulary | Why this surface |
 |---|---|---|---|
@@ -35,14 +35,15 @@ Read `references/patterns.md`. For each delegated step pick one primary surface 
 
 Rules:
 
-- Chat/thread is the default and a valid answer. A canvas, inline control or ambient notice must earn its place by the user's job.
-- Decide per step, not per app: a journey may switch surfaces.
+- Chat/thread is the default and a valid answer. A canvas, inline control or ambient notice must earn its place by the user's job; the surface playbook says when it wins and when it loses to another surface.
+- Decide per step, not per app: a journey may switch surfaces. When it does, name the handoff (for example thread → inline apply or run → return summary).
+- Describe each surface in its own verbs (`references/surfaces.md`); do not carry thread habits into inline, canvas or ambient.
 - Keep only controls that change a decision in the contract. Drop decoration.
 - Never invent a capability: if a pattern needs data or a permission the product does not have, say so.
 
 ### 4. State the states and failures
 
-For each step's surface, write what the user sees and can do in six plain states: **thinking**, **working** (a tool running), **waiting for you**, **blocked**, **done**, **failed**. Place user options where they matter: stop, redirect, correct, retry, undo, ask why.
+For each step's surface, in that surface's own terms, write what the user sees and can do in six plain states: **thinking**, **working** (a tool running), **waiting for you**, **blocked**, **done**, **failed**. Place user options where they matter: stop, redirect, correct, retry, undo, ask why.
 
 Cover at least three concrete failures and their deterministic fallback:
 

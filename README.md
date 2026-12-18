@@ -48,12 +48,13 @@ All paths live under `skills/agentic-design-skill/`, the only folder the skills 
 | [`SKILL.md`](skills/agentic-design-skill/SKILL.md) | The loop, critic gates and output order the agent loads. |
 | [`references/interaction-contract.md`](skills/agentic-design-skill/references/interaction-contract.md) | Fill-in template for step 2. |
 | [`references/patterns.md`](skills/agentic-design-skill/references/patterns.md) | Step 3 vocabulary: six pattern families, paraphrased from The Shape of AI. |
+| [`references/surfaces.md`](skills/agentic-design-skill/references/surfaces.md) | Step 3 playbooks for thread, inline control, canvas and ambient: when each wins and loses, its own verbs, state-sheet coverage. |
 | [`examples/worked-example.md`](skills/agentic-design-skill/examples/worked-example.md) | One complete run on a weekend-trip agent brief. |
 
 Everything outside `skills/agentic-design-skill/` (`PRODUCT.md`, `docs/`, `specs/`, `scripts/`, CI) is repo maintenance under the Lean Spec Kit: `docs/` is truth, `specs/` is work.
 
 ## Scope and sources
 
-MVP scope is behavior-level design. Deferred: deeper state lifecycle and delivery/accessibility mechanics, trust and reversibility reference, constrained generative composition, scored review rubric and evals, example library — pending in [`specs/README.md`](specs/README.md).
+MVP scope is behavior-level design. Shipped: the contract-first loop, the four surface playbooks and the pattern vocabulary. Deferred: state lifecycle and failure catalogue, trust and reversibility reference, constrained generative composition, implementation notes naming concrete libraries, scored review rubric and evals, example library — pending in [`specs/README.md`](specs/README.md).
 
 Vocabulary is paraphrased and cited from The Shape of AI (Emily Campbell, CC-BY-NC-SA); small anchors come from Apple HIG Machine Learning and the Microsoft HAX Toolkit. Sources and licence boundaries: [`docs/03-vocabulary.md`](docs/03-vocabulary.md). Repo code and original text are MIT ([`LICENSE`](LICENSE)).
