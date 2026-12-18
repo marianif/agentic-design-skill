@@ -7,13 +7,14 @@ The skill is a standard Agent Skill folder at `skills/agentic-design-skill/`: `S
 ## Frontmatter and triggers
 
 - `name`: `agentic-design-skill`, matching the folder name.
-- `description` (owned by `skills/agentic-design-skill/SKILL.md`, not repeated here): says what the skill does and when to use it. It must include the triggers — designing or prototyping an agentic product or feature, an AI assistant, copilot or task agent, a surface where an agent acts for the user. The exact string lives only in the `SKILL.md` frontmatter.
+- `description` (owned by `skills/agentic-design-skill/SKILL.md`, not repeated here): says what the skill does and when to use it. It must include the triggers — designing or prototyping an agentic product or feature, an AI assistant, copilot or task agent, a surface where an agent acts for the user, or making an existing screen, flow or static feature agentic. The exact string lives only in the `SKILL.md` frontmatter.
 
 ## Progressive disclosure and budget
 
 Paths are relative to `skills/agentic-design-skill/`:
 
 - `SKILL.md` is always loaded and holds the loop, the critic gates and the output order. Target under 200 lines.
+- `references/retrofit.md` is read before the loop when the brief starts from an existing screen, flow or static feature.
 - `references/interaction-contract.md` is read at step 2.
 - `references/patterns.md` and `references/surfaces.md` are read at step 3.
 - `examples/worked-example.md` is an optional illustration after or alongside the loop.

@@ -2,7 +2,7 @@
 
 ## What it is
 
-Agentic Design Skill is a portable design skill for agents. It changes how an agent approaches products where an AI agent acts on the user's behalf: before drawing screens it writes a short interaction contract, chooses a surface per job, names the states and failures the user will live through, and only then wireframes. The skill ships as `SKILL.md` plus three references and one worked example, and works in any harness that loads `SKILL.md` skills, with Open Design as the primary target.
+Agentic Design Skill is a portable design skill for agents. It changes how an agent approaches products where an AI agent acts on the user's behalf: before drawing screens it writes a short interaction contract, chooses a surface per job, names the states and failures the user will live through, and only then wireframes. The skill ships as `SKILL.md` plus four references and one worked example, and works in any harness that loads `SKILL.md` skills, with Open Design as the primary target.
 
 ## Why
 
@@ -16,8 +16,8 @@ Design skills and agents default to a static-UI habit: pages, components, a chat
 
 ## Scope
 
-- **In now:** MVP 0001 — the contract-first loop, surface choice per step with a compact Shape of AI vocabulary, plain-language states and failures, a six-question critic pass, one worked example, Agent Skill packaging. 0002 — surface playbooks for thread, inline control, canvas and ambient: when each wins and loses, its own verbs and its state-sheet coverage.
-- **Not now:** state × surface matrix and failure catalogue (0003), trust and reversibility reference (0004), constrained generative composition (0005), implementation notes naming concrete libraries (0006), scored review rubric and evals (0007), an example library (0008). Kept as pending rows in [`specs/README.md`](specs/README.md).
+- **In now:** MVP 0001 — the contract-first loop, surface choice per step with a compact Shape of AI vocabulary, plain-language states and failures, a six-question critic pass, one worked example, Agent Skill packaging. 0002 — surface playbooks for thread, inline control, canvas and ambient: when each wins and loses, its own verbs and its state-sheet coverage. 0003 — agentifying an existing screen or flow: step ledger, leave-manual option, existing path as fallback, no bolt-on AI.
+- **Not now:** state × surface matrix and failure catalogue (0004), trust and reversibility reference (0005), constrained generative composition (0006), implementation notes naming concrete libraries (0007), scored review rubric and evals (0008), an example library (0009). Kept as pending rows in [`specs/README.md`](specs/README.md).
 
 ## Principles
 
@@ -33,6 +33,7 @@ Design skills and agents default to a static-UI habit: pages, components, a chat
 - Each chosen surface is justified by the user's job; at least one brief legitimately keeps chat as its only surface.
 - State and failure coverage names the six plain states and at least three concrete failures (tool timeout, missing permission, off-schema or partial result).
 - Surface choices hold: inline, canvas and ambient briefs are answered without falling back to a chat thread.
+- Retrofit briefs produce a step ledger before the contract, keep at least one step manual or removed, and never bolt a chat thread onto an untouched screen.
 - `node scripts/spec-audit.mjs --strict` passes.
 - A newcomer reading [`README.md`](README.md) can state the difference in under two minutes.
 

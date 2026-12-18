@@ -1,6 +1,6 @@
 ---
 name: agentic-design-skill
-description: Design agentic product experiences with a contract-first loop. Use when asked to design or prototype a product, feature or flow where an AI agent acts for the user — an AI assistant, copilot, task agent, tool-using or generative feature, or any interface with delegation and human-in-the-loop approval — before choosing screens or components.
+description: Design agentic product experiences with a contract-first loop. Use when asked to design or prototype a product, feature or flow where an AI agent acts for the user — an AI assistant, copilot, task agent, tool-using or generative feature, or any interface with delegation and human-in-the-loop approval — or when making an existing screen, flow or static feature agentic — before choosing screens or components.
 ---
 
 # Agentic Design Skill
@@ -8,6 +8,10 @@ description: Design agentic product experiences with a contract-first loop. Use 
 Agentic products put an actor between the user's intent and the outcome. Treat the interface as a negotiation surface, not a set of pages. Screens are the last artifact, not the first.
 
 Use this skill for design and prototyping. It applies whenever AI does work for the user; skip it for static UI with no delegated or generative step.
+
+## Starting from an existing screen or flow
+
+If the brief is an existing screen, flow or static feature to make agentic, do not start with the contract. Read `references/retrofit.md` and produce a one-table **step ledger** first: each existing step, its disposition (leave manual, assist inline, delegate with approval, run in background), surface and why. Leave-manual is a valid answer; do not add a chat thread or an AI button unless a step's job needs it. The existing manual path becomes the fallback, and steps the agent takes over are simplified or removed, not kept beside it. Then run the loop below for delegated steps only.
 
 ## The loop
 
@@ -68,19 +72,22 @@ Show the six gates with pass or fail. Only when all six pass may you produce wir
 
 ## Output order
 
-1. Framing (3 lines)
-2. Interaction Contract
-3. Surface map (table)
-4. State and failure sheet
-5. Optional: wireframes, flows or code
+1. Step ledger (only when starting from an existing screen or flow)
+2. Framing (3 lines)
+3. Interaction Contract
+4. Surface map (table)
+5. State and failure sheet
+6. Optional: wireframes, flows or code
 
-Stop after step 4 if the user asked only for the plan; proceed to 5 when the brief asks for screens, a prototype or code. Write output copy in the user's language.
+Stop after the state sheet if the user asked only for the plan; proceed to wireframes when the brief asks for screens, a prototype or code. Write output copy in the user's language.
 
 A complete run on a sample brief is in `examples/worked-example.md`.
 
 ## Red flags in your own output
 
 - Jumping to a screen, component list or code before the contract exists.
+- A retrofit step ledger where nothing stays manual and nothing is simplified or removed.
+- A chat panel or AI button bolted onto an untouched screen.
 - Picking a surface per app ("the app has a chat") instead of per step.
 - A surface map row without a user job behind it.
 - A happy path with no blocked or failed state, or an apology text where a fallback should be.

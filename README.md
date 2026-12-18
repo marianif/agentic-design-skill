@@ -49,6 +49,7 @@ All paths live under `skills/agentic-design-skill/`, the only folder the skills 
 | [`references/interaction-contract.md`](skills/agentic-design-skill/references/interaction-contract.md) | Fill-in template for step 2. |
 | [`references/patterns.md`](skills/agentic-design-skill/references/patterns.md) | Step 3 vocabulary: six pattern families, paraphrased from The Shape of AI. |
 | [`references/surfaces.md`](skills/agentic-design-skill/references/surfaces.md) | Step 3 playbooks for thread, inline control, canvas and ambient: when each wins and loses, its own verbs, state-sheet coverage. |
+| [`references/retrofit.md`](skills/agentic-design-skill/references/retrofit.md) | Entry for making an existing screen, flow or static feature agentic: step ledger, dispositions, existing path as fallback. |
 | [`examples/worked-example.md`](skills/agentic-design-skill/examples/worked-example.md) | One complete run on a weekend-trip agent brief. |
 
 Everything outside `skills/agentic-design-skill/` (`PRODUCT.md`, `docs/`, `specs/`, `scripts/`, CI) is repo maintenance under the Lean Spec Kit: `docs/` is truth, `specs/` is work.

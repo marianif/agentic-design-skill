@@ -6,6 +6,15 @@ The skill runs one loop before any screen exists. Steps 1–4 produce artifacts 
 
 An agent loads the skill when the user asks to design or prototype an agentic product or feature (an AI assistant, copilot, task agent or flow where the agent acts for the user), or asks how such a surface should work. The frontmatter description carries these triggers; packaging rules are in [`04-packaging.md`](04-packaging.md).
 
+## Existing screen or flow (retrofit)
+
+When the brief starts from an existing screen, flow or static feature to make agentic, the first artifact is a **step ledger**: each existing step, what happens today, its disposition (leave manual, assist inline, delegate with approval, run in background), its surface and why. The rules live in [`references/retrofit.md`](../skills/agentic-design-skill/references/retrofit.md):
+
+- Map today's flow before proposing anything; leave-manual is a valid disposition.
+- Justify each disposition from cost of a wrong result and reversibility, not from a preference for chat or AI.
+- Keep the existing manual path as the deterministic fallback; simplify or remove steps the agent takes over.
+- Write the Interaction Contract, surface map and state sheet only for delegated steps; if none is delegated, stop.
+
 ## Loop
 
 ### Step 1 — Frame the job
@@ -50,7 +59,7 @@ Only when all six pass may wireframes, flows or code follow — and only if the 
 
 ## Output order
 
-The agent delivers: framing (3 lines) → Interaction Contract → surface map table → state and failure sheet → then, optionally, wireframes/flow/code. A full run is shown in [`examples/worked-example.md`](../skills/agentic-design-skill/examples/worked-example.md).
+For a retrofit the step ledger comes first. The agent delivers: framing (3 lines) → Interaction Contract → surface map table → state and failure sheet → then, optionally, wireframes/flow/code. A full run is shown in [`examples/worked-example.md`](../skills/agentic-design-skill/examples/worked-example.md).
 
 ## Boundaries
 
