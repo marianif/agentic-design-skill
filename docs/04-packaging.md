@@ -19,7 +19,10 @@ The skill is a standard Agent Skill folder: `SKILL.md` at the root with YAML fro
 
 ## Install
 
-Copy or symlink the folder as `agentic-design` into the harness's skills directory — directory-based harnesses such as OpenCode use `~/.config/opencode/skills/agentic-design`, Claude Code uses `~/.claude/skills/agentic-design` — and start a new session so the skill is discovered. In Open Design, load the folder through the harness's skill setting. Then ask for design help on an agentic product; the skill triggers from its description.
+- **Primary path:** the skills CLI, open-sourced by Vercel Labs. `npx skills add marianif/agentic-design` installs into the detected agent (or one chosen with `-a`); `--list` previews discovery without installing. The CLI resolves the root `SKILL.md` from the public repo and lists the skill on skills.sh.
+- **Manual path:** copy or symlink the folder as `agentic-design` into the harness's skills directory — OpenCode uses `~/.config/opencode/skills/agentic-design`, Claude Code uses `~/.claude/skills/agentic-design` — and start a new session so the skill is discovered. In Open Design, load the folder through the harness's skill setting.
+
+Then ask for design help on an agentic product; the skill triggers from its description.
 
 ## Licence boundary
 

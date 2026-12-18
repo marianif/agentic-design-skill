@@ -14,7 +14,15 @@ See it run end to end on one small brief: [`examples/worked-example.md`](example
 
 ## Install
 
-Clone the repo straight into your agent's skills directory:
+Install with the open skills CLI (Claude Code, OpenCode, Codex, Cursor and other supported agents):
+
+```bash
+npx skills add marianif/agentic-design
+```
+
+Preview without installing: `npx skills add marianif/agentic-design --list`. The skills CLI resolves the root `SKILL.md` of this public repo and lists the skill on [skills.sh](https://www.skills.sh/marianif/agentic-design).
+
+Or clone straight into your agent's skills directory:
 
 ```bash
 git clone https://github.com/marianif/agentic-design ~/.config/opencode/skills/agentic-design

@@ -58,4 +58,4 @@ None. Truth docs land in this bootstrap slice.
 
 ## Findings
 
-None yet.
+- (while doing) Post-publish check: the skills CLI resolves the repo's root `SKILL.md` (`npx skills add marianif/agentic-design --list` reports one skill, `agentic-design`) and a test install succeeds. Install paths are now owned by `docs/04-packaging.md`; the public listing is at https://www.skills.sh/marianif/agentic-design.
