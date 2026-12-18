@@ -14,7 +14,13 @@ See it run end to end on one small brief: [`examples/worked-example.md`](example
 
 ## Install
 
-Copy or symlink this folder as `agentic-design` into your agent's skills directory and start a new session:
+Clone the repo straight into your agent's skills directory:
+
+```bash
+git clone https://github.com/marianif/agentic-design ~/.config/opencode/skills/agentic-design
+```
+
+Or copy or symlink an existing checkout as `agentic-design` into your skills directory and start a new session:
 
 - **OpenCode:** `~/.config/opencode/skills/agentic-design`
 - **Claude Code:** `~/.claude/skills/agentic-design`
