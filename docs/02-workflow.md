@@ -37,10 +37,11 @@ For each delegated step choose one primary surface — **thread**, **canvas**, *
 - Pick per step, not per app: one journey can use several surfaces. When the journey hands off, name the handoff.
 - Describe a surface in its own verbs; do not simulate thread habits inside a notification, an inline action or a canvas.
 - Pick only controls that change a decision in the contract; drop the rest.
+- When a step uses a thread, asks structured questions or delegates to a subagent, apply [`references/agent-transcript.md`](../skills/agentic-design-skill/references/agent-transcript.md): questions as forms anchored to the answer place, folded routine work, visible sub-runs, and the thread's reference object kept in view.
 
 ### Step 4 — State and failure sheet
 
-For each step's surface, in that surface's own terms, state what the user sees and can do in six plain states: **thinking**, **working** (a tool running), **waiting for you**, **blocked**, **done**, **failed**. User options to allocate where they belong: stop, redirect, correct, retry, undo, ask why. Always cover at least three concrete failures — a tool timeout, a missing permission or connection, and an off-schema or partial result — each with a deterministic fallback: the screen never goes blank, the user's input survives, and a manual or partial path stays usable. This MVP stays in plain behavior language; delivery mechanics (transport, latency budgets, announcement behavior) are out of scope.
+For each step's surface, in that surface's own terms, state what the user sees and can do in six plain states: **thinking**, **working** (a tool running), **waiting for you**, **blocked**, **done**, **failed**. Routine thinking and tool steps may fold into one expandable trace with a derived summary; questions, permission outcomes, failures, notices and subagent runs are never folded. User options to allocate where they belong: stop, redirect, correct, retry, undo, ask why. Always cover at least three concrete failures — a tool timeout, a missing permission or connection, and an off-schema or partial result — each with a deterministic fallback: the screen never goes blank, the user's input survives, and a manual or partial path stays usable. This MVP stays in plain behavior language; delivery mechanics (transport, latency budgets, announcement behavior) are out of scope.
 
 ### Step 5 — Critic pass
 

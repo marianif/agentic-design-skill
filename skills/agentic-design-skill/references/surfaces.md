@@ -8,9 +8,9 @@ The default when the job is a conversation: shaping intent, asking for missing d
 
 - **Wins when** the request is open or thin, the user needs back-and-forth, or the work has no object on screen to act on.
 - **Loses to** inline when the change applies to content already on screen; canvas when the user must inspect, compare or manipulate a result; ambient when the job is long-running or starts without the user.
-- **Entry and scope** open input; suggestions only to show what is possible; attachments pin the material the request refers to.
-- **While it works** thinking and tool steps are visible at a useful level; a partial answer stays in place; stop and redirect are always reachable.
-- **Correction and undo** edit or retry the request; keep the previous result reachable instead of overwriting it; if alternatives branch, the old path survives.
+- **Entry and scope** open input; suggestions only to show what is possible; attachments and context show as removable chips; a thread can keep the object it refers to in a context pane beside it.
+- **While it works** routine thinking and tool steps fold into one collapsed, expandable trace with a derived summary, a failed count and the live action; messages, questions, permission outcomes, notices and subagent runs never fold; a partial answer stays in place; stop and redirect are always reachable.
+- **Correction and undo** edit or retry the request; keep the previous result reachable instead of overwriting it; if alternatives branch, the old path survives. Deleting a thread is undoable; a running thread is stopped before it is deleted.
 - **Exit** when the result becomes an object, hand it to a canvas or apply it inline; do not trap the result in the transcript.
 - **Fallback** keep the user's input and the partial answer; offer retry or a manual path; never answer a failure with only an apology.
 
@@ -57,5 +57,6 @@ Work that runs without the user watching: scheduled, triggered, long-running or 
 - **One run, several surfaces.** A step may start on thread, be confirmed inline, continue on canvas and report back ambient. Name the handoff: thread → inline apply, canvas → approval on the artifact, run → return summary.
 - **State belongs to the artifact or the run, not the conversation.** Resuming on another surface or after a break shows the same state.
 - **Verbs stay native.** Do not simulate a thread inside a notification or a canvas; a compact summary with a decision is enough.
+- **Questions stay explicit and structured.** Where the user answers, a question is a form with answer, decline and cancel; never fold a pending question into progress or bury it in the transcript.
 - **Decisions live where the user is.** A pending approval, question or failure is reachable and answerable from the surface the user is already on.
 - **Density follows attention.** Live detail on the surface the user is watching; a status line and a return summary everywhere else.

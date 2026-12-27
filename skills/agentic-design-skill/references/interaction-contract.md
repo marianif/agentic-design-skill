@@ -21,11 +21,13 @@ Step 2 of the Agentic Design loop. Fill this before any screen, component list o
 - **Agent proposes, user confirms:** <list>
 - **Agent never does:** <list>
 - **Autonomy:** <suggest | act on request | proactive with notice>
+- **Subagents:** <does the agent delegate part of the run? If so, how a child run appears, what it inherits and how the user sees it>
 - **Reversibility per action:** <undoable | reversible with effort (say how) | irreversible, needs approval>
 
 ## Trust, correction, failure
 
-- **Visible while working:** <what the user can see of progress, sources and assumptions>
+- **Visible while working:** <what the user can see of progress, sources and assumptions; what folds into a summary and what stays always visible>
+- **When the agent asks:** <structured question form: fields, required or optional, choices and Other; what decline and cancel do; where a pending question lives>
 - **Correction:** <how the user fixes a wrong result and sees that it took effect>
 - **Explanation level:** <none | outcome only | why and sources | full action log>
 - **Three failures to design for:** <tool timeout | missing permission | off-schema or partial result — adapt to this job>

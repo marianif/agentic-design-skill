@@ -31,7 +31,7 @@ Read `references/interaction-contract.md` and fill it in. It is one page; mark u
 
 ### 3. Choose a surface per step
 
-Read `references/patterns.md` and `references/surfaces.md`. For each delegated step pick one primary surface — thread, canvas, inline control or ambient — and name the controls you need using the six pattern families. Put it in a table:
+Read `references/patterns.md` and `references/surfaces.md`; when a step asks structured questions, delegates to a subagent or uses a thread, also read `references/agent-transcript.md`. For each delegated step pick one primary surface — thread, canvas, inline control or ambient — and name the controls you need using the six pattern families. Put it in a table:
 
 | Delegated step | Surface | Vocabulary | Why this surface |
 |---|---|---|---|
@@ -91,5 +91,7 @@ A complete run on a sample brief is in `examples/worked-example.md`.
 - Picking a surface per app ("the app has a chat") instead of per step.
 - A surface map row without a user job behind it.
 - A happy path with no blocked or failed state, or an apology text where a fallback should be.
+- A wall of raw tool rows or thinking in place of a folded, expandable trace.
+- A question asked as blank prose, or a pending question or decision hidden inside routine progress.
 - Nine controls where two would decide the matter.
 - Padding the document with vocabulary terms instead of using them.

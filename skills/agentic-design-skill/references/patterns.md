@@ -1,6 +1,6 @@
 # Pattern vocabulary
 
-Step 3 lookup. Pattern names and short definitions are paraphrased from *The Shape of AI* by Emily Campbell (<https://www.shapeof.ai/>, accessed 2026-12-18; CC-BY-NC-SA). The library is the source for the full catalog; this file is a working subset in our own words. Use the names to make a surface map row concrete, not as a shopping list.
+Step 3 lookup. Pattern names and short definitions are paraphrased from *The Shape of AI* by Emily Campbell (<https://www.shapeof.ai/>, accessed 2026-12-18; CC-BY-NC-SA). The library is the source for the full catalog; this file is a working subset in our own words. Use the names to make a surface map row concrete, not as a shopping list. A closing section adds a few first-party names from our own Lantern workbench practice.
 
 ## Pick by need
 
@@ -82,6 +82,17 @@ Step 3 lookup. Pattern names and short definitions are paraphrased from *The Sha
 - **Personality** — the character and manner the agent projects.
 - **Color** — visual cues that mark AI features or content.
 - **Iconography** — icons that mark AI-backed actions.
+
+## Agent-interface names (first-party practice)
+
+A small set of names from our own Lantern workbench practice (MIT; see `docs/03-vocabulary.md` in the repo). Use them only when a sentence would otherwise be vaguer.
+
+- **Question card** — a structured form the agent uses to collect missing input, with answer, decline and cancel as distinct acts.
+- **Activity trace** — the collapsed, expandable record of routine thinking and tool steps, with a derived summary and failed count.
+- **Subagent card** — a nested, expandable child run with its own state, transcript and inherited limits.
+- **Thread rail** — the light list of threads with pin, sort, rename, search and undoable delete.
+- **Context pane** — a per-thread side pane that keeps the live object a thread is about beside the thread.
+- **Mode switch** — an explicit selector for how much the agent may do (for example plan vs act), naming the scope.
 
 ## Using the list
 

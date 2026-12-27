@@ -17,6 +17,7 @@ Paths are relative to `skills/agentic-design-skill/`:
 - `references/retrofit.md` is read before the loop when the brief starts from an existing screen, flow or static feature.
 - `references/interaction-contract.md` is read at step 2.
 - `references/patterns.md` and `references/surfaces.md` are read at step 3.
+- `references/agent-transcript.md` is read at step 3 when a step asks structured questions, delegates to a subagent or uses a thread.
 - `examples/worked-example.md` is an optional illustration after or alongside the loop.
 - Repo-only material (`README.md`, `PRODUCT.md`, `docs/`, `specs/`, `scripts/`, CI) sits outside the skill folder and is not needed at runtime or installed by the skills CLI.
 

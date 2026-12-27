@@ -35,6 +35,13 @@ Surface playbooks (`references/surfaces.md`) and later depth slices draw on desi
 - **Victor Yocco, Smashing Magazine (2026)** — agentic UX and transparency series (<https://www.smashingmagazine.com/2026/02/designing-agentic-ai-practical-ux-patterns/>, <https://www.smashingmagazine.com/2026/05/practical-interface-patterns-ai-transparency/>, accessed 2026-12-18); © Smashing Magazine, cited only.
 - **Product documentation** — GitHub Copilot (<https://docs.github.com/en/copilot>), Claude Code (<https://code.claude.com/docs>), Cursor (<https://cursor.com/docs>), ChatGPT scheduled tasks (<https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt>), Figma (<https://help.figma.com/hc/en-us/articles/23955143044247>), Notion AI (<https://www.notion.com/help/notion-ai-faqs>), Linear agents (<https://linear.app/docs/agents-in-linear>), Zapier (<https://help.zapier.com>), all accessed 2026-12-18; vendor-owned docs cited only and treated as claims about behaviour, not measured evidence.
 
+## First-party practice — Lantern
+
+A few agent-interface rules and names come from our own Lantern workbench (first-party; <https://github.com/marianif/lantern>, MIT; accessed 2026-12-27, checked at commit `9e67219`; specs 0074, 0078, 0080, 0081, 0082 and 0085 in that repo).
+
+- **Used in the skill:** quiet working state; folded, expandable activity trace with derived summary and failed count; structured question cards (one field at a time, progress, validation, answer/decline/cancel, records) and multi-round interviews; nested subagent cards with inherited mode and scope; thread workspace with a light thread rail, undoable delete and per-thread context pane; explicit mode and scope; missing capability hidden, never faked.
+- **Boundary:** only these behaviour patterns are paraphrased into [`references/agent-transcript.md`](../skills/agentic-design-skill/references/agent-transcript.md) and a few names in `references/patterns.md` (Question card, Activity trace, Subagent card, Thread rail, Context pane, Mode switch). Lantern's product surfaces (Trail, Flow canvas, Lume), provider names, protocol details, storage keys and styling never enter the payload.
+
 ## Selection rule
 
 A pattern name enters [`references/patterns.md`](../skills/agentic-design-skill/references/patterns.md) only if it helps name a surface or control the loop would otherwise describe in a sentence. When adding one, keep the source and access date here, paraphrase, and check whether a truth doc changes. The MVP list maps one-to-one to the six families.
